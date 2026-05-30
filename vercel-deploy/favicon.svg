@@ -1,0 +1,29 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#0A0B0D"/>
+      <stop offset="100%" stopColor="#141519"/>
+    </linearGradient>
+    <linearGradient id="cubeGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stopColor="#00D8FF"/>
+      <stop offset="100%" stopColor="#FF00FF"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="1" result="coloredBlur"/>
+      <feMerge>
+        <feMergeNode in="coloredBlur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+  
+  <rect width="64" height="64" fill="url(#bgGrad)"/>
+  
+  <g filter="url(#glow)">
+    <polygon points="32,10 46,24 46,40 32,54 18,40 18,24" fill="rgba(0,216,255,0.1)" stroke="url(#cubeGrad1)" strokeWidth="2"/>
+    <polygon points="32,10 46,24 46,40 32,54" fill="rgba(255,0,255,0.1)" stroke="#FF00FF" strokeWidth="1.5"/>
+    <polygon points="32,10 18,24 18,40 32,54" fill="rgba(0,216,255,0.1)" stroke="#00D8FF" strokeWidth="1.5"/>
+  </g>
+  
+  <text x="32" y="34" fontSize="18" fill="#00D8FF" textAnchor="middle" fontWeight="bold">♪</text>
+</svg>
